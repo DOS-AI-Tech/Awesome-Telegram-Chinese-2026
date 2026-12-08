@@ -50,6 +50,7 @@ AI 助理、格式转换、下载工具等。
 | 名称 | 链接 | 简介 |
 | --- | --- | --- |
 | 易搜中文搜索 | [https://t.me/ezsou_bot](https://t.me/ezsou_bot) | 全媒体搜索机器人, 易搜中文搜索，一搜就有！ |
+| IMBA Wallet | [https://t.me/imbawallet_bot](https://t.me/imbawallet_bot) | 多链加密钱包与 Telegram Mini App：支持虚拟 Visa/Mastercard 卡（Apple Pay/Google Pay）、150+ 国家旅行 eSIM 与 20,000+ 全球礼品卡。 |
 
 <!-- BOTS:END -->
 
