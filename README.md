@@ -106,6 +106,7 @@ AI 助理、格式转换、下载工具等。
 | 东南亚大事件 | [https://t.me/daxxx](https://t.me/daxxx) | 东南亚热点事件、新闻与时事分析频道。 |
 | 獨立媒體 inmediahk.net | [https://t.me/inmediahknet](https://t.me/inmediahknet) | 香港独立媒体新闻与分析资讯频道。 |
 | 【华尔街见闻】- 财经时讯 \| AI 实时互动 | [https://t.me/financenewsdaily](https://t.me/financenewsdaily) | 财经时讯、AI 实时互动与市场资讯频道。 |
+| 黄金外汇市场观察 | [https://t.me/huangjinwaihui1](https://t.me/huangjinwaihui1) | 中文现货黄金与外汇市场观察，整理盘前观察、每周关键价位速查表和复盘笔记。 |
 
 #### 游戏与二次元
 
