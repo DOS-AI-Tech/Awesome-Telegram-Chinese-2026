@@ -50,6 +50,7 @@ AI 助理、格式转换、下载工具等。
 | 名称 | 链接 | 简介 |
 | --- | --- | --- |
 | 易搜中文搜索 | [https://t.me/ezsou_bot](https://t.me/ezsou_bot) | 全媒体搜索机器人, 易搜中文搜索，一搜就有！ |
+| SEO Tools Best (@seotoolsbest_bot) | [https://t.me/seotoolsbest_bot](https://t.me/seotoolsbest_bot) | 免费的多语言（14种语言）SEO与站长工具目录及Mini App，收录180+全球工具，支持搜索与TOP-20精选。 |
 
 <!-- BOTS:END -->
 
