@@ -67,6 +67,7 @@ AI 助理、格式转换、下载工具等。
 | 🤖 AI+｜AI编程&程序开发 | [https://t.me/clawstaffs](https://t.me/clawstaffs) | 用 AI 自动化开发技术构建 AI Agent,数字员工 提效你的业务！ |
 | 🎨 AI+｜AI做图 & 提示词分享 | [https://t.me/ailibrarya](https://t.me/ailibrarya) | 分享 GPT Image、Midjourney、FLUX、Nano Banana、Grok提示词/Prompt与做图技巧,每周更新！ |
 | 👷 AI+ ｜AI提效工具&Tools推荐 | [https://t.me/skillslib](https://t.me/skillslib) | 用 AI 把你的工作效率提高 10 倍，每周分享实战工作流、skills、Agent、AI工具、AI应用案例！ |
+| 科技圈 Lynx · AI 快讯&福利 | [https://t.me/Lx_groups](https://t.me/Lx_groups) | AI 模型发布与降价 30 分钟速报（附原始信源）、每日 09:05 早报精选与免费开发者/API 福利，1,054+ 订阅、6,279+ 条历史内容，零付费墙，配套双语技术站 blog.lynxflow.co。 |
 
 #### Web3
 
